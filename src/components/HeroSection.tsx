@@ -68,7 +68,7 @@ export default function HeroSection() {
           className="opacity-0 absolute bottom-14 right-12 text-right z-10"
         >
           <p className="font-sans text-[9px] tracking-[0.26em] uppercase text-white/40 mb-2">
-            Starting from
+            Starting from new
           </p>
           <p className="font-display text-[4rem] font-light leading-none text-white">
             $189
